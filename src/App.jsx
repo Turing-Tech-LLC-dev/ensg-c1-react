@@ -21,6 +21,8 @@ import WelcomeBanner from "./components/WelcomeBanner";
 import WelcomeMessage from "./components/WelcomeMessage";
 import Features from "./components/Features";
 import StoreList from "./components/StoreList";
+import MakeAnnoucement from "./components/MakeAnnoucement";
+import { Toaster } from "react-hot-toast";
 
 
 function App() {
@@ -28,8 +30,10 @@ function App() {
   return (
     <>
       <Container>
+        <Toaster />
         <Header />
         <Login />
+        <MakeAnnoucement />
         <BookingForm />
         <AddProductForm />
         <CourseForm />

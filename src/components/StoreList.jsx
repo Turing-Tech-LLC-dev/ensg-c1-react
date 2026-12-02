@@ -1,26 +1,28 @@
-import { useEffect, useState } from "react"
+import { useEffect, useState} from "react"
 import StoreItem from "./StoreItem";
 
 function StoreList() {
     const [products, setProducts] = useState(null);
 
-/*     const fetchProducts = useCallback(async () => {
-        const response = await fetch("https://fakestoreapi.com/products");
-        const data = await response.json();
-        setProducts(data);
+    useEffect(() => {
+        const fetchProducts = async () => {
+            try {
+                const response = await fetch("https://fakestoreapi.com/products");
+                const data = await response.json();
+                setProducts(data);
+            } catch (err) {
+                console.error(err);
+            }
+        }
+        fetchProducts();
     }, []);
 
-    useEffect(() => {
-        const getProducts = () => fetchProducts();
-        getProducts();
-    }, [fetchProducts]); */
-
-    useEffect(() => {
+    /* useEffect(() => {
         fetch("https://fakestoreapi.com/products")
             .then(response => response.json())
             .then(data => setProducts(data))
             .catch(e => console.error(e));
-    }, []);
+    }, []); */
 
     if (!products) {
         return <p className="text-3xl text-center font-bold text-blue-500">No products available...</p>

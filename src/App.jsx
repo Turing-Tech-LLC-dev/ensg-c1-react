@@ -23,15 +23,23 @@ import Features from "./components/Features";
 import StoreList from "./components/StoreList";
 import MakeAnnoucement from "./components/MakeAnnoucement";
 import { Toaster } from "react-hot-toast";
+import QuoteList from "./components/QuoteList";
+import QuoteCount from "./components/QuoteCount";
+import { useQuote } from "./hook/useQuote";
 
 
 function App() {
+  const quotes = useQuote();
 
   return (
     <>
       <Container>
         <Toaster />
         <Header />
+
+        <QuoteList />
+        <QuoteCount quotes={quotes} />
+
         <Login />
         <MakeAnnoucement />
         <BookingForm />

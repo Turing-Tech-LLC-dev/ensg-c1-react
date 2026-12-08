@@ -6,21 +6,16 @@ export const navList = [
     },
     {
         id: 2,
-        href: "/products",
-        linkText: "Products"
-    },
-    {
-        id: 3,
         href: "/quotes",
         linkText: "Quotes"
     },
     {
-        id: 4,
+        id: 3,
         href: "/contact",
         linkText: "Contact"
     },
     {
-        id: 5,
+        id: 4,
         href: "/dashboard",
         linkText: "Dashboard"
     },

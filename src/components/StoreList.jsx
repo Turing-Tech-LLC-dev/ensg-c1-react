@@ -1,8 +1,10 @@
 import { useEffect, useState} from "react";
 import StoreItem from "./StoreItem";
+import { useNavigate } from "react-router";
 
 function StoreList() {
     const [products, setProducts] = useState(null);
+    const navigate = useNavigate();
 
     useEffect(() => {
         const fetchProducts = async () => {
@@ -16,6 +18,10 @@ function StoreList() {
         }
         fetchProducts();
     }, []);
+
+    function handleViewProduct(id) {
+        navigate(`/dashboard/products/${id}`);
+    }
 
     /* useEffect(() => {
         fetch("https://fakestoreapi.com/products")
@@ -37,6 +43,7 @@ function StoreList() {
                         title={product.title}
                         price={product.price}
                         image={product.image}
+                        onViewProduct={() => handleViewProduct(product.id)}
                     />
                 ))
             }

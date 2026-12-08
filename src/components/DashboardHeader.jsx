@@ -8,6 +8,7 @@ function DashboardHeader() {
                 <Link to="/">Home</Link>
                 <Link to="/dashboard">Dashboard</Link>
                 <Link to="/dashboard/profile">Profile</Link>
+                <Link to="/dashboard/products">Products</Link>
             </nav>
         </header>
     )

@@ -1,5 +1,5 @@
 import { NavLink } from "react-router";
-import { navList } from "../../data/nav";
+import { navList } from "../data/nav";
 
 function HeaderNav() {
     return (

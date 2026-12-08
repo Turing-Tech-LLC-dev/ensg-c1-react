@@ -1,6 +1,6 @@
-function StoreItem({title, price, image}) {
+function StoreItem({title, price, image, onViewProduct}) {
     return (
-        <article className="border border-black/50 rounded-3xl shadow-2xl overflow-hidden">
+        <article className="border border-black/50 rounded-3xl shadow-2xl overflow-hidden py-8 px-4">
             <div className="border h-40 w-full overflow-hidden p-4">
                 <img src={image} className="w-full h-full object-contain" loading="lazy" />
             </div>
@@ -10,6 +10,10 @@ function StoreItem({title, price, image}) {
 
                 <span className="text-xs font-semibold">${price}</span>
             </div>
+
+            <button className="bg-amber-300 cursor-pointer py-2 px-4 text-xs font-medium" onClick={onViewProduct}>
+                View Product Details
+            </button>
         </article>
     )
 }
